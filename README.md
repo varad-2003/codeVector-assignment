@@ -1,4 +1,4 @@
-# Product Browser Take-Home Project
+# BACKEND-PROJECT
 
 A backend-first full-stack app with cursor-based product pagination designed to handle ~200,000 products with stable ordering and no duplicates.
 
